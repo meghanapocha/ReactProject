@@ -1,0 +1,83 @@
+
+.products-page {
+    background: #fff9f3;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+/* Banner */
+
+.products-banner {
+    background: linear-gradient(120deg, #e8c5aa, #f7e5d6);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.products-banner h1 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: #633e2c;
+    margin-bottom: 15px;
+}
+
+.products-banner p {
+    color: #805b47;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* Heading */
+
+.category-title {
+    text-align: center;
+    color: #633e2c;
+    font-size: 30px;
+    margin: 45px 0 30px;
+}
+
+/* Cards */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+.category-card {
+    background: white;
+    text-align: center;
+    padding: 40px 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #633e2c;
+    box-shadow: 0 5px 20px rgba(90, 50, 30, 0.08);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    background: #f5e6d9;
+}
+
+.category-card span {
+    font-size: 55px;
+}
+
+.category-card h3 {
+    font-size: 21px;
+    margin: 18px 0 10px;
+}
+
+.category-card p {
+    color: #967764;
+    font-size: 14px;
+}
+
+@media(max-width: 768px) {
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

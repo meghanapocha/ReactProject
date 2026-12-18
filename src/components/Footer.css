@@ -1,0 +1,24 @@
+
+.foot {
+    background-color: #342820;
+    color: #fffdf9;
+    width: 100%;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.foot p:first-child {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin: 0 0 10px;
+}
+
+.foot p:last-child {
+    font-size: 13px;
+    color: #c8b9ac;
+    margin: 0;
+    letter-spacing: 0.5px;
+}

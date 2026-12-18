@@ -1,0 +1,153 @@
+
+.home {
+    background-color: #faf8f4;
+    color: #3b302b;
+}
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 50px;
+    min-height: 480px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: #a87555;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: #3b302b;
+}
+
+.hero-description {
+    color: #766a62;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 430px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    background-color: #a87555;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #80583f;
+}
+
+/* Hero Image */
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Specialties Section */
+
+.specialties {
+    text-align: center;
+    padding: 75px 30px;
+    background-color: #f1e8df;
+}
+
+.intro-small {
+    color: #a87555;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.specialties h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    line-height: 1.4;
+    margin: 18px 0;
+    color: #3b302b;
+}
+
+.specialties-description {
+    color: #766a62;
+    max-width: 550px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.specialties-items {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.specialty {
+    max-width: 250px;
+}
+
+.specialty h3 {
+    color: #a87555;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.specialty p {
+    color: #766a62;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 6%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .specialties h2 {
+        font-size: 29px;
+    }
+
+    .specialties-items {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+}
